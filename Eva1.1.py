@@ -1,0 +1,5 @@
+Nombre = input("Ingresa tu Nombre: ")
+Apellido = input("Ingresa tu Apellido: ")
+Sección = input("Ingresa Codigo-Sección: ")
+Sede = input("Ingresar Sede: ")
+print(f"\nInformación capturada: {Nombre} {Apellido}, Sección: {Sección}, Sede: {Sede}")
